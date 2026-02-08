@@ -1,0 +1,6 @@
+# file: requirements.txt
+
+streamlit
+torch
+transformers
+pillow
